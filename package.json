@@ -40,6 +40,8 @@
     "./*": "./dist/*.css"
   },
   "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "@substrate-system/tapzero": "^0.10.17",
     "auto-changelog": "^2.4.0",
     "cssnano": "^7.0.6",
     "markdown-toc": "^1.2.0",
@@ -62,5 +64,8 @@
     "url": "https://github.com/substrate-system/a11y/issues"
   },
   "license": "SEE LICENSE IN LICENSE",
-  "homepage": "https://github.com/substrate-system/a11y"
+  "homepage": "https://github.com/substrate-system/a11y",
+  "allowScripts": {
+    "fsevents@2.3.3": true
+  }
 }

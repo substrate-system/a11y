@@ -1,7 +1,5 @@
-import { test } from '@bicycle-codes/tapzero'
-import { example } from '../src/index.js'
+import { test } from '@substrate-system/tapzero'
 
 test('example', async t => {
     t.ok('ok', 'should be an example')
-    example()
 })
